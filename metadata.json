@@ -1,0 +1,6 @@
+{
+  "name": "Meridian IELTS Academic",
+  "description": "Interactive IELTS Academic self-study dashboard and timed mock examination platform with band tracking, study streaks, and academic vocabulary bank.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
